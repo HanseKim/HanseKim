@@ -1,11 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=Sehan%20Kim&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20React%20%2F%20React%20Native&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=Sehan%20Kim&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Developer%20%C2%B7%20React%20%2F%20React%20Native%20%2F%20Node.js&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://hansekim.github.io/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=flat-square&logo=githubpages&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/sehan-kim-9b97b5387/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:kimbird2002@naver.com"><img src="https://img.shields.io/badge/Email-03C75A?style=flat-square&logo=naver&logoColor=white" /></a>
 <a href="https://solved.ac/sehankim/"><img src="https://img.shields.io/badge/solved.ac-17CE3A?style=flat-square&logoColor=white" /></a>
+
+**🇰🇷 한국어** · [🇺🇸 English](https://github.com/HanseKim/HanseKim/blob/main/README.en.md)
 
 </div>
 
